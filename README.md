@@ -31,6 +31,9 @@ Centered content area with descriptive text
 
 project-folder/
 │
+
 ├── index.html          # Main HTML file
+
 ├── style.css          # CSS stylesheet (not included)
+
 └── README.md          # Project documentation
